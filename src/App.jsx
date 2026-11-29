@@ -8,6 +8,7 @@ import Contact from '../pages/Contact';
 import AboutUs from '../pages/AboutUs'
 import FacilitiesPage from '../pages/FacilitiesPage';
 import Rooms from '../pages/Rooms';
+import WhatsAppButton from '../components/WhatsAppButton';
 function App() {
   return (
     <BrowserRouter>
@@ -22,6 +23,7 @@ function App() {
       </Routes>
 
       <Footer />
+<WhatsAppButton/>
       <ScrollToTop />
     </BrowserRouter>
   );
