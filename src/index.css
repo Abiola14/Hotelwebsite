@@ -1,3 +1,36 @@
+
+/* GLOBAL RESPONSIVE FIX */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container,
+.container-fluid {
+  max-width: 100%;
+}
+
+
 /* Mobile */
 @media (max-width: 576px) {
   .hotel-section {
